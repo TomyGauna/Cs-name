@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS2 Callouts Argentina 🇦🇷</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body class="bg-zinc-950 text-zinc-100 h-screen overflow-hidden flex flex-col">
+
+  <!-- Header -->
+  <header class="flex items-center gap-4 px-5 py-3 bg-zinc-900 border-b border-zinc-800 flex-shrink-0">
+    <h1 class="text-lg font-bold tracking-tight">
+      CS2 Callouts <span class="text-yellow-400">Argentina</span>
+      <span class="ml-1">🇦🇷</span>
+    </h1>
+
+    <!-- Map selector -->
+    <nav id="map-selector" class="flex gap-2 ml-4 flex-wrap">
+      <!-- Populated by JS -->
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="flex flex-1 overflow-hidden">
+
+    <!-- Map viewport -->
+    <div id="map-viewport" class="relative flex-1 overflow-hidden bg-zinc-950 flex items-center justify-center">
+      <!-- Map image wrapper (this one gets the CSS zoom transform) -->
+      <div id="map-wrapper" class="map-wrapper">
+        <img id="map-img" src="" alt="Mapa" draggable="false" class="map-img" />
+      </div>
+
+      <!-- Dismiss overlay (click outside to zoom out) -->
+      <div id="dismiss-overlay" class="dismiss-overlay hidden"></div>
+
+      <!-- Hotspot layer (stays fixed, not transformed) -->
+      <div id="hotspot-layer" class="hotspot-layer"></div>
+
+      <!-- Loading indicator -->
+      <div id="map-loading" class="absolute inset-0 flex items-center justify-center text-zinc-500 text-sm">
+        Cargando mapa…
+      </div>
+    </div>
+
+    <!-- Callout panel (slides in from right) -->
+    <aside id="callout-panel" class="callout-panel">
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-xs font-bold tracking-widest uppercase text-yellow-400">Callout</span>
+        <button id="back-btn" class="text-xs text-zinc-400 border border-zinc-700 px-3 py-1 rounded hover:text-zinc-100 hover:border-zinc-500 transition-colors">
+          ← Volver
+        </button>
+      </div>
+
+      <h2 id="top-callout-name" class="text-3xl font-extrabold text-yellow-400 leading-tight mb-1"></h2>
+      <p class="text-xs text-zinc-500 mb-5">Nombre más votado</p>
+
+      <!-- Callout list -->
+      <div id="callout-list" class="flex flex-col gap-2 mb-5"></div>
+
+      <!-- Suggest form -->
+      <div class="border-t border-zinc-800 pt-4">
+        <p class="text-xs text-zinc-500 mb-2">¿Conocés otro nombre?</p>
+        <div class="flex gap-2">
+          <input
+            id="suggest-input"
+            type="text"
+            maxlength="100"
+            placeholder="Sugerí un nombre…"
+            class="flex-1 bg-zinc-800 border border-zinc-700 rounded px-3 py-2 text-sm focus:outline-none focus:border-yellow-500 placeholder-zinc-600"
+          />
+          <button
+            id="suggest-btn"
+            class="bg-yellow-500 hover:bg-yellow-400 text-black font-bold text-sm px-4 py-2 rounded transition-colors"
+          >
+            +
+          </button>
+        </div>
+        <p id="suggest-error" class="text-red-400 text-xs mt-1 hidden"></p>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "map": "inferno",
+  "positions": [
+    {
+      "id": "inferno_a_site",
+      "x": 25, "y": 30,
+      "zoom_x": 25, "zoom_y": 30, "zoom_scale": 3,
+      "callouts": ["El A", "Sitio A"]
+    },
+    {
+      "id": "inferno_banana",
+      "x": 30, "y": 72,
+      "zoom_x": 30, "zoom_y": 72, "zoom_scale": 3,
+      "callouts": ["La Banana", "Banana"]
+    },
+    {
+      "id": "inferno_b_site",
+      "x": 55, "y": 65,
+      "zoom_x": 55, "zoom_y": 65, "zoom_scale": 3,
+      "callouts": ["El B", "Sitio B"]
+    },
+    {
+      "id": "inferno_apartments",
+      "x": 18, "y": 52,
+      "zoom_x": 18, "zoom_y": 52, "zoom_scale": 3,
+      "callouts": ["Los Deptos", "Los Apartamentos"]
+    },
+    {
+      "id": "inferno_mid",
+      "x": 50, "y": 48,
+      "zoom_x": 50, "zoom_y": 48, "zoom_scale": 3,
+      "callouts": ["El Medio", "Mid"]
+    },
+    {
+      "id": "inferno_top_banana",
+      "x": 24, "y": 64,
+      "zoom_x": 24, "zoom_y": 64, "zoom_scale": 3.5,
+      "callouts": ["El Top Banana", "Top Banana"]
+    },
+    {
+      "id": "inferno_ct_spawn",
+      "x": 65, "y": 35,
+      "zoom_x": 65, "zoom_y": 35, "zoom_scale": 3,
+      "callouts": ["La Cuna CT", "Spawn CT"]
+    },
+    {
+      "id": "inferno_t_spawn",
+      "x": 12, "y": 38,
+      "zoom_x": 12, "zoom_y": 38, "zoom_scale": 2.5,
+      "callouts": ["La Cuna T", "Spawn T"]
+    },
+    {
+      "id": "inferno_library",
+      "x": 20, "y": 22,
+      "zoom_x": 20, "zoom_y": 22, "zoom_scale": 3.5,
+      "callouts": ["La Biblioteca", "Library"]
+    },
+    {
+      "id": "inferno_arch",
+      "x": 30, "y": 35,
+      "zoom_x": 30, "zoom_y": 35, "zoom_scale": 3.5,
+      "callouts": ["El Arco", "Arch"]
+    },
+    {
+      "id": "inferno_pit",
+      "x": 16, "y": 30,
+      "zoom_x": 16, "zoom_y": 30, "zoom_scale": 3.5,
+      "callouts": ["El Foso", "El Pit"]
+    },
+    {
+      "id": "inferno_fountain",
+      "x": 58, "y": 60,
+      "zoom_x": 58, "zoom_y": 60, "zoom_scale": 3.5,
+      "callouts": ["La Fuente", "Fountain"]
+    }
+  ]
+}

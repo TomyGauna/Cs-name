@@ -1,0 +1,83 @@
+{
+  "map": "mirage",
+  "positions": [
+    {
+      "id": "mirage_a_site",
+      "x": 28, "y": 32,
+      "zoom_x": 28, "zoom_y": 32, "zoom_scale": 3,
+      "callouts": ["El A", "Sitio A"]
+    },
+    {
+      "id": "mirage_ticket_booth",
+      "x": 22, "y": 42,
+      "zoom_x": 22, "zoom_y": 42, "zoom_scale": 3.5,
+      "callouts": ["El Ticket", "La Boletería"]
+    },
+    {
+      "id": "mirage_jungle",
+      "x": 16, "y": 28,
+      "zoom_x": 16, "zoom_y": 28, "zoom_scale": 3,
+      "callouts": ["La Jungla", "Jungle"]
+    },
+    {
+      "id": "mirage_balcony",
+      "x": 35, "y": 22,
+      "zoom_x": 35, "zoom_y": 22, "zoom_scale": 3.5,
+      "callouts": ["El Balcón", "Balcony"]
+    },
+    {
+      "id": "mirage_ct",
+      "x": 55, "y": 28,
+      "zoom_x": 55, "zoom_y": 28, "zoom_scale": 3,
+      "callouts": ["El CT", "Spawn CT"]
+    },
+    {
+      "id": "mirage_mid",
+      "x": 50, "y": 52,
+      "zoom_x": 50, "zoom_y": 52, "zoom_scale": 3,
+      "callouts": ["El Medio", "Mid"]
+    },
+    {
+      "id": "mirage_window",
+      "x": 44, "y": 40,
+      "zoom_x": 44, "zoom_y": 40, "zoom_scale": 3.5,
+      "callouts": ["La Ventana", "Window"]
+    },
+    {
+      "id": "mirage_short",
+      "x": 40, "y": 32,
+      "zoom_x": 40, "zoom_y": 32, "zoom_scale": 3,
+      "callouts": ["El Corto", "Short"]
+    },
+    {
+      "id": "mirage_b_site",
+      "x": 72, "y": 52,
+      "zoom_x": 72, "zoom_y": 52, "zoom_scale": 3,
+      "callouts": ["El B", "Sitio B"]
+    },
+    {
+      "id": "mirage_van",
+      "x": 64, "y": 52,
+      "zoom_x": 64, "zoom_y": 52, "zoom_scale": 3.5,
+      "callouts": ["La Camioneta", "Van"]
+    },
+    {
+      "id": "mirage_bench",
+      "x": 74, "y": 44,
+      "zoom_x": 74, "zoom_y": 44, "zoom_scale": 3.5,
+      "callouts": ["El Banco", "Bench"]
+    },
+    {
+      "id": "mirage_t_spawn",
+      "x": 20, "y": 70,
+      "zoom_x": 20, "zoom_y": 70, "zoom_scale": 2.5,
+      "callouts": ["La Cuna T", "Spawn T"]
+    },
+    {
+      "id": "mirage_top_mid",
+      "x": 42, "y": 60,
+      "zoom_x": 42, "zoom_y": 60, "zoom_scale": 3,
+      "callouts": ["El Top Medio", "Top Mid"]
+    }
+  ]
+}

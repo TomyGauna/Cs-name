@@ -1,0 +1,65 @@
+{
+  "map": "nuke",
+  "positions": [
+    {
+      "id": "nuke_a_site",
+      "x": 55, "y": 30,
+      "zoom_x": 55, "zoom_y": 30, "zoom_scale": 3,
+      "callouts": ["El A", "Sitio A"]
+    },
+    {
+      "id": "nuke_b_site",
+      "x": 55, "y": 65,
+      "zoom_x": 55, "zoom_y": 65, "zoom_scale": 3,
+      "callouts": ["El B", "Sitio B"]
+    },
+    {
+      "id": "nuke_outside",
+      "x": 20, "y": 48,
+      "zoom_x": 20, "zoom_y": 48, "zoom_scale": 3,
+      "callouts": ["El Afuera", "Outside"]
+    },
+    {
+      "id": "nuke_lobby",
+      "x": 35, "y": 70,
+      "zoom_x": 35, "zoom_y": 70, "zoom_scale": 3,
+      "callouts": ["El Lobby", "Lobby"]
+    },
+    {
+      "id": "nuke_ramp",
+      "x": 48, "y": 48,
+      "zoom_x": 48, "zoom_y": 48, "zoom_scale": 3,
+      "callouts": ["La Rampa", "Ramp"]
+    },
+    {
+      "id": "nuke_secret",
+      "x": 62, "y": 48,
+      "zoom_x": 62, "zoom_y": 48, "zoom_scale": 3.5,
+      "callouts": ["El Secreto", "Secret"]
+    },
+    {
+      "id": "nuke_heaven",
+      "x": 55, "y": 20,
+      "zoom_x": 55, "zoom_y": 20, "zoom_scale": 3.5,
+      "callouts": ["El Cielo", "Heaven"]
+    },
+    {
+      "id": "nuke_silo",
+      "x": 25, "y": 30,
+      "zoom_x": 25, "zoom_y": 30, "zoom_scale": 3,
+      "callouts": ["El Silo", "Silo"]
+    },
+    {
+      "id": "nuke_ct_spawn",
+      "x": 75, "y": 48,
+      "zoom_x": 75, "zoom_y": 48, "zoom_scale": 3,
+      "callouts": ["La Cuna CT", "Spawn CT"]
+    },
+    {
+      "id": "nuke_t_spawn",
+      "x": 15, "y": 70,
+      "zoom_x": 15, "zoom_y": 70, "zoom_scale": 2.5,
+      "callouts": ["La Cuna T", "Spawn T"]
+    }
+  ]
+}
